@@ -1,1 +1,1 @@
-Welcome to the SSM wiki!
+Download from: http://download.systemimager.org/pub/ssm/
